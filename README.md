@@ -490,6 +490,7 @@ node scripts/check-refs.js
 2. 在規範庫根目錄執行那條 `init.js`。Greenfield 開新目錄；Catchup 進公司專案根目錄。
 3. 用 Cursor 打開目標專案，貼上 Grok 產生的 Prompt。`.cursor/rules/core-gate.mdc` 會以 `alwaysApply: true` 套進之後每一則對話。Greenfield 也可以直接呼叫 `@pm-ba`、`@designer`、`@architect`、`@programmer`，它們分別指向對應的 Skill。
 4. 通關密語由你自己打。「確認，可以設計」只進入文件。「確認，可以實作」或「確認，可以改」才允許改程式。Grok 不代替你說這幾句。
+5. **一功能一新視窗**：每做完一個功能並通過測試後，下一個功能請在 Grok Bot 要求開啟「全新 Cursor 對話」，不要重複沿用超過 100K Tokens 的舊對話，避免重複計算歷史紀錄消耗額度。
 
 ---
 
